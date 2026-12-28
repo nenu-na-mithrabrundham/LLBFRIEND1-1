@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ANU LLB Semester 1 Study Portal. Access syllabus, subject notes, and study materials for all six subjects.">
+
+    <title>ANU LLB | Semester 1 Study Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">⚖</span>
+                <span>LLB <span class="gold-text">FRIEND</span></span>
+            </a>
+
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#syllabus">Syllabus</a>
+                <a href="#subjects">Subjects</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="container hero-content">
+
+            <span class="hero-tag">ACHARYA NAGARJUNA UNIVERSITY</span>
+
+            <h1>
+                Your Law Studies,<br>
+                <span class="gold-text">Made Easier.</span>
+            </h1>
+
+            <p>
+                Your dedicated study companion for ANU LL.B Semester 1.
+                Access syllabus and subject-wise study materials in one place.
+            </p>
+
+            <a href="#subjects" class="primary-btn">
+                Explore Subjects →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container main-content">
+
+        <!-- SYLLABUS SECTION -->
+        <section class="syllabus-section" id="syllabus">
+
+            <div class="section-heading">
+                <span class="section-label">ACADEMIC REFERENCE</span>
+                <h2>Semester Syllabus</h2>
+                <p>View or download the complete ANU LL.B Semester 1 syllabus.</p>
+            </div>
+
+            <div class="syllabus-card">
+
+                <div class="syllabus-icon">📚</div>
+
+                <div class="syllabus-info">
+                    <h3>ANU LL.B Semester 1 Syllabus</h3>
+                    <p>Official syllabus reference document</p>
+                </div>
+
+                <div class="syllabus-actions">
+                    <button class="outline-btn" onclick="readSyllabus()">
+                        Read Syllabus
+                    </button>
+
+                    <button class="primary-small-btn" onclick="downloadSyllabus()">
+                        Download PDF
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SUBJECTS SECTION -->
+        <section class="subjects-section" id="subjects">
+
+            <div class="section-heading">
+                <span class="section-label">LEARNING MATERIALS</span>
+                <h2>Semester 1 Subjects</h2>
+                <p>Choose a subject to access its study material.</p>
+            </div>
+
+
+            <!-- SEARCH -->
+            <div class="search-wrapper">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search subjects..."
+                    autocomplete="off"
+                >
+
+            </div>
+
+
+            <!-- SUBJECT CARDS -->
+            <div class="subjects-grid" id="subjectsContainer">
+
+                <!-- Cards are generated through JavaScript -->
+
+            </div>
+
+            <p id="noResults" class="no-results" hidden>
+                No subjects found. Try another search.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- PDF READER MODAL -->
+    <div class="modal" id="pdfModal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <div>
+                    <span class="modal-label">DOCUMENT READER</span>
+                    <h3 id="pdfTitle">PDF Viewer</h3>
+                </div>
+
+                <button class="close-btn" onclick="closePDF()" aria-label="Close PDF viewer">
+                    &times;
+                </button>
+
+            </div>
+
+            <iframe
+                id="pdfFrame"
+                title="PDF Document Viewer"
+                src=""
+            ></iframe>
+
+            <div class="modal-footer">
+
+                <a
+                    id="modalDownload"
+                    class="primary-small-btn"
+                    href="#"
+                    download
+                >
+                    Download PDF
+                </a>
+
+                <button class="outline-btn" onclick="closePDF()">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-logo">
+                ⚖ LLB <span class="gold-text">FRIEND</span>
+            </div>
+
+            <p>Learn. Understand. Practice. Succeed.</p>
+
+            <p class="copyright">
+                © 2026 LLB FRIEND | ANU LL.B Semester 1 Study Portal
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

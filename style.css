@@ -1,0 +1,529 @@
+
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f5f6fa;
+    color: #17243a;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.gold-text {
+    color: #d6ad55;
+}
+
+
+/* ==============================
+   HEADER
+============================== */
+
+.header {
+    background: #101e35;
+    padding: 17px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.logo-icon {
+    color: #d6ad55;
+    margin-right: 7px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: #e4e8ef;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d6ad55;
+}
+
+
+/* ==============================
+   HERO SECTION
+============================== */
+
+.hero {
+    background: linear-gradient(120deg, #101e35, #1d3557);
+    color: white;
+    padding: 95px 0 105px;
+}
+
+.hero-content {
+    max-width: 1200px;
+}
+
+.hero-tag {
+    display: inline-block;
+    color: #e5bd68;
+    border: 1px solid rgba(229, 189, 104, 0.5);
+    padding: 7px 14px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 23px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 62px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    color: #d0d8e5;
+    max-width: 580px;
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+
+/* ==============================
+   BUTTONS
+============================== */
+
+.primary-btn,
+.primary-small-btn,
+.outline-btn {
+    display: inline-block;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: 0.3s;
+    font-family: inherit;
+}
+
+.primary-btn {
+    background: #d6ad55;
+    color: #101e35;
+    padding: 13px 25px;
+}
+
+.primary-btn:hover,
+.primary-small-btn:hover {
+    background: #bd9140;
+    transform: translateY(-2px);
+}
+
+.primary-small-btn {
+    background: #d6ad55;
+    color: #101e35;
+    padding: 10px 16px;
+    font-size: 13px;
+}
+
+.outline-btn {
+    background: transparent;
+    border: 1px solid #c9a34f;
+    color: #17243a;
+    padding: 10px 16px;
+    font-size: 13px;
+}
+
+.outline-btn:hover {
+    background: #f5eddd;
+}
+
+
+/* ==============================
+   MAIN CONTENT
+============================== */
+
+.main-content {
+    padding-top: 65px;
+    padding-bottom: 75px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.section-label {
+    color: #b28b3f;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #14243c;
+    font-size: 32px;
+    margin: 7px 0;
+}
+
+.section-heading p {
+    color: #727b89;
+    font-size: 14px;
+}
+
+
+/* ==============================
+   SYLLABUS SECTION
+============================== */
+
+.syllabus-section {
+    margin-bottom: 85px;
+}
+
+.syllabus-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e7e9ee;
+    box-shadow: 0 5px 20px rgba(18, 37, 62, 0.05);
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.syllabus-icon {
+    background: #f7f0df;
+    color: #b28b3f;
+    font-size: 30px;
+    padding: 17px;
+    border-radius: 8px;
+}
+
+.syllabus-info {
+    flex: 1;
+}
+
+.syllabus-info h3 {
+    font-size: 18px;
+    color: #17243a;
+}
+
+.syllabus-info p {
+    color: #818996;
+    font-size: 13px;
+}
+
+.syllabus-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+
+/* ==============================
+   SEARCH
+============================== */
+
+.search-wrapper {
+    max-width: 550px;
+    margin: 0 auto 35px;
+    position: relative;
+}
+
+.search-wrapper input {
+    width: 100%;
+    padding: 15px 18px 15px 45px;
+    border: 1px solid #dfe3e9;
+    border-radius: 7px;
+    background: white;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-wrapper input:focus {
+    border-color: #c9a34f;
+    box-shadow: 0 0 0 3px rgba(201, 163, 79, 0.12);
+}
+
+.search-icon {
+    position: absolute;
+    left: 16px;
+    top: 8px;
+    font-size: 25px;
+    color: #9ba2ad;
+}
+
+
+/* ==============================
+   SUBJECT CARDS
+============================== */
+
+.subjects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.subject-card {
+    background: white;
+    border: 1px solid #e7e9ee;
+    border-radius: 10px;
+    padding: 25px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(18, 37, 62, 0.035);
+    display: flex;
+    flex-direction: column;
+}
+
+.subject-card:hover {
+    transform: translateY(-5px);
+    border-color: #d6ad55;
+    box-shadow: 0 10px 25px rgba(18, 37, 62, 0.09);
+}
+
+.subject-number {
+    background: #f7f0df;
+    color: #a17b30;
+    font-size: 12px;
+    font-weight: 800;
+    width: fit-content;
+    padding: 6px 12px;
+    border-radius: 4px;
+    margin-bottom: 18px;
+}
+
+.subject-card h3 {
+    color: #17243a;
+    font-size: 18px;
+    line-height: 1.4;
+    min-height: 52px;
+    margin-bottom: 10px;
+}
+
+.subject-card p {
+    color: #7b8492;
+    font-size: 13px;
+    margin-bottom: 23px;
+    flex: 1;
+}
+
+.subject-actions {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: auto;
+}
+
+.subject-actions button {
+    flex: 1;
+    min-width: 100px;
+}
+
+.no-results {
+    text-align: center;
+    color: #7b8492;
+    padding: 30px;
+}
+
+
+/* ==============================
+   PDF MODAL
+============================== */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(7, 15, 28, 0.85);
+    padding: 25px;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content {
+    width: 100%;
+    max-width: 1100px;
+    height: 90vh;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-header {
+    background: #101e35;
+    color: white;
+    padding: 16px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.modal-header h3 {
+    font-size: 17px;
+}
+
+.modal-label {
+    font-size: 10px;
+    color: #d6ad55;
+    letter-spacing: 1.5px;
+}
+
+.close-btn {
+    border: none;
+    background: none;
+    color: white;
+    font-size: 32px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+#pdfFrame {
+    width: 100%;
+    flex: 1;
+    border: none;
+    background: #e9edf2;
+}
+
+.modal-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    padding: 13px 20px;
+    border-top: 1px solid #e7e9ee;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+.footer {
+    background: #101e35;
+    color: #d0d8e5;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.footer p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.copyright {
+    color: #8d9aab;
+    margin-top: 20px !important;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 900px) {
+
+    .subjects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 13px;
+    }
+
+    nav {
+        gap: 20px;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .syllabus-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .syllabus-actions {
+        width: 100%;
+    }
+
+    .syllabus-actions button {
+        flex: 1;
+    }
+
+    .subjects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-card h3 {
+        min-height: auto;
+    }
+
+    .modal {
+        padding: 8px;
+    }
+
+    .modal-content {
+        height: 95vh;
+    }
+
+}
