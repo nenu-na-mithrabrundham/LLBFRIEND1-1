@@ -66,6 +66,7 @@ body {
 nav {
     display: flex;
     gap: 30px;
+    align-items: center;
 }
 
 nav a {
@@ -77,6 +78,33 @@ nav a {
 
 nav a:hover {
     color: #d6ad55;
+}
+
+
+/* ==============================
+   CASE ANALYSIS BUTTON
+============================== */
+
+.case-analysis-btn {
+    display: inline-block;
+    background: #d6ad55;
+    color: #101e35 !important;
+    padding: 9px 17px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-decoration: none;
+    border: 1px solid #d6ad55;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.case-analysis-btn:hover {
+    background: transparent;
+    color: #d6ad55 !important;
+    border-color: #d6ad55;
+    transform: translateY(-2px);
 }
 
 
@@ -482,7 +510,18 @@ nav a:hover {
     }
 
     nav {
-        gap: 20px;
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .case-analysis-btn {
+        padding: 7px 11px;
+        font-size: 11px;
     }
 
     .hero {
